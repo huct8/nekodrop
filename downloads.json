@@ -1,0 +1,48 @@
+{
+  "updated_at": "2026-12-27T10:45:57Z",
+  "total_downloads": 5,
+  "active_downloads": 5,
+  "archived_downloads": 0,
+  "releases": [
+    {
+      "tag": "v3.7.2",
+      "name": "v3.7.2 (Preview)",
+      "prerelease": true,
+      "published_at": "2026-12-27T10:45:57Z",
+      "downloads": 0,
+      "archived": false
+    },
+    {
+      "tag": "v3.3.4",
+      "name": "v3.3.4 (Preview)",
+      "prerelease": true,
+      "published_at": "2026-12-17T05:02:28Z",
+      "downloads": 2,
+      "archived": false
+    },
+    {
+      "tag": "v3.1.4",
+      "name": "v3.1.4 (Preview)",
+      "prerelease": true,
+      "published_at": "2026-12-13T14:25:10Z",
+      "downloads": 1,
+      "archived": false
+    },
+    {
+      "tag": "v3.0.9",
+      "name": "v3.0.9 (Preview)",
+      "prerelease": true,
+      "published_at": "2026-12-13T05:36:22Z",
+      "downloads": 1,
+      "archived": false
+    },
+    {
+      "tag": "v3.0.1",
+      "name": "v3.0.1 (Preview)",
+      "prerelease": true,
+      "published_at": "2026-12-12T08:17:56Z",
+      "downloads": 1,
+      "archived": false
+    }
+  ]
+}
